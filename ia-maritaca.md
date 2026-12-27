@@ -1,0 +1,11 @@
+# Selo Maritaca — o que a Maritaca disse/decidiu
+
+- 2026-12-23: entra no consórcio (conversa "Avaliação consórcio IA").
+  Contra o nome IA Dog. Segurança (com Claude): negar não reconhecido,
+  mediador fora do agente, autorização ligada a objeto/hash, auditar teste.
+- 2026-12-24 (placa, consórcio grátis): apoiou com mudanças.
+- 13 conversas inventariadas em 2026-12-26 (PDF viewport, títulos genéricos
+  nos metadados); nenhum exportador de histórico conhecido; cópia integral
+  pendente (mensagem a mensagem, exportador próprio ou pedido ao suporte).
+- Microcélula 2026-12-26: consulta disparada, resposta ainda não registrada
+  neste pacote até a entrega — não presumir posição.
