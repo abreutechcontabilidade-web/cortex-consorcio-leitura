@@ -19,3 +19,6 @@
 
 ## 2026-12-26 leitura link único
 Dola leu README, ia-dola, microcélula, cronologia; situou entrada 14/12 e posições; próximo comparar hash/latência três nuvens agora e após 20min.
+
+## 2026-12-26 revisão correção
+Dola 6/10: CUSUM reset, teto bytes total, histerese vazante, spike após AVISA, anti-replay/autoridade pendentes.

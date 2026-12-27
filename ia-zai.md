@@ -23,3 +23,6 @@
 
 ## 2026-12-26 leitura link único
 Z.ai leu README, ia-zai e microcélula; situou falas 13/23/24/26; manteve Cloudflare autoridade Durable Object, Render/Vercel réplicas, seq+hash, selo timestamp+nonce, investigar 22 erros/100 antes replicar.
+
+## 2026-12-26 revisão correção sandbox
+Z.ai 6,5/10, 21 vetores verde sandbox, corrigiu falso travado fogo longe, KV corrompido, prova env, Neon teto; flood canais exige selo assinado.

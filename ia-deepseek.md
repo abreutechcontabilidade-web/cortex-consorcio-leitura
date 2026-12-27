@@ -25,3 +25,6 @@
 
 ## 2026-12-26 leitura link único
 DeepSeek leu README, ia-deepseek, microcélula; situou Corte fio vermelho; manteve 4/10, único escritor, chave selo fora réplicas, conflito fail-closed QUARENTENA.
+
+## 2026-12-26 revisão correção
+DeepSeek 7/10 aprova ressalvas: teto Neon/Oracle divergente, estado corrompido derruba, autenticação pendente, prova local.

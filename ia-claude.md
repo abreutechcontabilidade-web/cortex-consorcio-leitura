@@ -22,3 +22,6 @@
 
 ## 2026-12-26 leitura link único
 Claude leu pacote e código, corrigiu nota 4 para 3/10: mistura fontes/canais um estado, vazante CALADO, selo falso constructor/Fiocruz corpo, toString, JSON ruim derruba Render, fogo 4km CALADO. Corrigir núcleo antes autoridade/autenticação.
+
+## 2026-12-26 revisão correção
+Claude nota 4/10: fogo histórico 50,45,4 CALADO, enchente 200 CALADO, travado apaga AVISA, POST abortado derruba, 16 canais falsos bloqueiam real, Neon teto conflito.
