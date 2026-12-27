@@ -9,3 +9,9 @@
   pendente (mensagem a mensagem, exportador próprio ou pedido ao suporte).
 - Microcélula 2026-12-26: consulta disparada, resposta ainda não registrada
   neste pacote até a entrega — não presumir posição.
+
+## 2026-12-26 microcélula
+Maritaca AJUSTAR: quórum 2/3 falha fechada, matriz queda forçada, scanner segredos zero.
+
+## 2026-12-26 leitura link único
+Maritaca leu pacote, nota 5/10, autoridade mínima Durable Object seq/hash/selo assinado, Render/Vercel testemunhas, queda QUARENTENA.

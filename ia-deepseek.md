@@ -22,3 +22,6 @@
 - Exportação integral gerada 2026-12-26, disponível até 2027-01-02;
   download ainda não confirmado. Credenciais expostas em conversas antigas:
   existência registrada, valores nunca copiados, revogação é decisão dele.
+
+## 2026-12-26 leitura link único
+DeepSeek leu README, ia-deepseek, microcélula; situou Corte fio vermelho; manteve 4/10, único escritor, chave selo fora réplicas, conflito fail-closed QUARENTENA.

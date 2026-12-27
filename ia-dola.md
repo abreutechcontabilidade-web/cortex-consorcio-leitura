@@ -16,3 +16,6 @@
   neste pacote até a entrega — não presumir posição.
 - Chave embutida em código de microbioma achada em 2026-12-22: existência
   registrada, valor omitido, rotação decisão dele.
+
+## 2026-12-26 leitura link único
+Dola leu README, ia-dola, microcélula, cronologia; situou entrada 14/12 e posições; próximo comparar hash/latência três nuvens agora e após 20min.

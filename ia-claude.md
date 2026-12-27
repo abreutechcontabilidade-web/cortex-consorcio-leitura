@@ -19,3 +19,6 @@
   criptográfica.
 - Exportação de dados solicitada 2026-12-26; e-mail de pronto recebido,
   download não confirmado, link expira ~2026-12-27 13:32 -03.
+
+## 2026-12-26 leitura link único
+Claude leu pacote e código, corrigiu nota 4 para 3/10: mistura fontes/canais um estado, vazante CALADO, selo falso constructor/Fiocruz corpo, toString, JSON ruim derruba Render, fogo 4km CALADO. Corrigir núcleo antes autoridade/autenticação.

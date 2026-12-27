@@ -20,3 +20,6 @@
   dormindo é réplica fria. Com isso sobe para 7–8.
 - Sandbox/pesquisa da Z.ai devem ser usados como mão de obra, não só opinião
   (método do consórcio).
+
+## 2026-12-26 leitura link único
+Z.ai leu README, ia-zai e microcélula; situou falas 13/23/24/26; manteve Cloudflare autoridade Durable Object, Render/Vercel réplicas, seq+hash, selo timestamp+nonce, investigar 22 erros/100 antes replicar.
